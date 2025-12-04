@@ -74,6 +74,8 @@ data-warehouse-project/
 │
 ├── tests/                              # Test scripts and quality files
 │
+├── docs/                               # Diagrams and data flow images
+│
 ├── README.md                           # Project overview and instructions
 └── requirements.txt                    # Dependencies and requirements for the project
 ```
